@@ -8,5 +8,5 @@ I transitioned into data analytics out of a passion for modern analytical tools,
 - 📍 Location: Based in Perm, Russia — open to local or remote opportunities.
    
 I genuinely enjoy working with data and discovering actionable insights. I am currently open to new work opportunities.
-- 📂 My projects: [data-analyst-petprojects](/PolinaSolonitsyna/data-analyst-petprojects/README.md)
+- 📂 My projects: [data-analyst-petprojects](./PolinaSolonitsyna/data-analyst-petprojects)
 - ✈️ Telegram: [@thesweetestsalt](https://t.me/thesweetestsalt)
